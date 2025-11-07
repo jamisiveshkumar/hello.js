@@ -105,7 +105,7 @@ You don’t need to write code to contribute — there are many ways to help:
 
 ---
 
-## ✅ Contribution Checklist
+## ✅ Contribution Checklist:
 
 - [ ] Forked and cloned the repo
 - [ ] Installed dependencies (`npm install`)
